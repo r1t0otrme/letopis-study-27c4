@@ -1,0 +1,1 @@
+{"name": "Летопись · История России", "short_name": "Летопись", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f8f6f1", "theme_color": "#f8f6f1", "lang": "ru", "icons": [{"src": "192.png", "type": "image/png", "sizes": "192x192", "purpose": "any maskable"}, {"src": "512.png", "type": "image/png", "sizes": "512x512", "purpose": "any maskable"}]}
